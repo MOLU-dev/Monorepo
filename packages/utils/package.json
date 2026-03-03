@@ -1,0 +1,10 @@
+{
+  "name": "@monorepo/utils",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@monorepo/proto": "workspace:*"
+  }
+}
+
+

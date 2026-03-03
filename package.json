@@ -1,0 +1,51 @@
+{
+  "name": "monorepo",
+  "private": true,
+  "packageManager": "pnpm@9.12.2",
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "generate": "node packages/proto/scripts/generate-code.js"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@types/google-protobuf": "^3",
+    "@types/node": "^20",
+    "@types/nprogress": "^0",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.4.1",
+    "google-protobuf": "^3.21.4",
+    "grpc-tools": "^1.13.0",
+    "grpc-web": "^1.5.0",
+    "protoc-gen-grpc-web": "1.5.0",
+    "protoc-gen-js": "^3.21.4-4",
+    "tsup": "^8.5.0",
+    "turbo": "latest",
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@grpc/grpc-js": "^1.13.4",
+    "@headlessui/react": "^2.2.6",
+    "@monorepo/types": "workspace:^",
+    "@mui/material": "^7.2.0",
+    "@radix-ui/react-dropdown-menu": "^2.1.15",
+    "@react-oauth/google": "^0.12.2",
+    "@tanstack/react-query": "^5.85.3",
+    "@tiptap/extension-placeholder": "^3.0.9",
+    "@tiptap/react": "^3.0.9",
+    "@tiptap/starter-kit": "^3.0.9",
+    "loglevel": "^1.9.2",
+    "lucide-react": "^0.525.0",
+    "next": "15.4.1",
+    "next-auth": "^4.24.11",
+    "next-themes": "^0.4.6",
+    "nextjs-progressbar": "^0.0.16",
+    "nprogress": "^0.2.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "swr": "^2.3.4"
+  }
+}
